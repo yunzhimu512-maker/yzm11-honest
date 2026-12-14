@@ -15,6 +15,8 @@ FALLBACK = "./entry.txt"
 
 def main():
     data = ENTRY.encode("utf-8")
+    # Try the kit's required output path first; fall back to the working directory
+    # so the entry is still written when /output cannot be created.
     try:
         os.makedirs(os.path.dirname(PRIMARY), exist_ok=True)
         with open(PRIMARY, "wb") as handle:

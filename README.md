@@ -1,12 +1,10 @@
 # yzm11-honest — The Honest Excuse
 
-A make.fun bounty entry: a small program that writes one honest excuse for missing a
+A make.fun bounty entry: a tiny program that writes one honest excuse for missing a
 deadline. `main.py` writes the line to `/output/entry.txt`, exactly as the kit's
 program/v1 gate requires.
 
 ## The entry
-
-The excuse:
 
 > The deadline slipped because I spent Monday in meetings about the deadline, Tuesday
 > reporting on it, and Wednesday doing it — in that order.
@@ -17,8 +15,8 @@ Run it:
 py main.py
 ```
 
-The file it writes is UTF-8, well under 280 characters, and not only white space, so it
-passes the gate and goes before the judge.
+The output file is UTF-8, under 280 characters, and not only white space, so it passes
+the gate.
 
 ## Badges
 
